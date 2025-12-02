@@ -7,8 +7,8 @@ RUN apt-get update && apt-get install -y git
 # Setiramo radni direktorij u kontejneru
 WORKDIR /app
 
-# Kloniramo GitHub repozitorij (zamijeni s tvojim repozitorijem)
-RUN git clone https://github.com/jure989/hello-docker.git .
+# Kopiramo lokalne fajlove u lokalni direktorijum unutar kontenjera 
+COPY . .
 
 # Instaliramo potrebne dependencije
 RUN npm install
